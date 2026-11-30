@@ -118,6 +118,7 @@ expiration_bucket_csv: |
     copernicus,cri_adf_leaps,*,120,prip-rs-cristal-cri-aux
     copernicus,cri_adf_cadcf,*,120,prip-rs-cristal-cri-aux
     copernicus,cri_adf_preo_,*,120,prip-rs-cristal-cri-aux
+    copernicus,cri-cadip-session,*,120,prip-rs-cristal-cri-session
     copernicus,crisac0fr,*,120,prip-rs-cristal-crisac0fr
     copernicus,crisac0lr,*,120,prip-rs-cristal-crisac0lr
     copernicus,crisic0fr,*,120,prip-rs-cristal-crisic0fr
@@ -138,3 +139,4 @@ expiration_bucket_csv: |
     copernicus,crihkmraw,*,120,prip-rs-cristal-crihkmraw
     copernicus,criamr0__,*,120,prip-rs-cristal-criamr0xx
     copernicus,criacq0__,*,120,prip-rs-cristal-criacq0xx
+    copernicus,cril0brk_,*,120,prip-rs-cristal-cril0brkx
