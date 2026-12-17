@@ -13,6 +13,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 >- **Fixed** for any bug fixes.
 >- **Security** in case of vulnerabilities.
 
+## [1.0a17] - 2026-12-17
+
+### Added
+
+- [RSPY-1298](https://github.com/RS-PYTHON/rs-server-deployment/pull/117) : Add 2 buckets for CRISTAL staging in rs-dpr-deployment
+- [RSPY-1299](https://github.com/RS-PYTHON/rs-server-deployment/pull/116) : Enable cri_l0 processor and HTTPRoute path in rs-dpr-service
+- [RSPY-1130](https://github.com/RS-PYTHON/rs-server-deployment/pull/115) : Catalog search item id without extension
+
+### Changed
+
+- [PR#110](https://github.com/RS-PYTHON/rs-server-deployment/pull/110) : Use Default Retain Storage Added in rs-infra part
+- [PR#109](https://github.com/RS-PYTHON/rs-server-deployment/pull/109) : Update to pgstac 0.10.2
+
 ## [1.0a16] - 2026-11-23
 
 ### Added
