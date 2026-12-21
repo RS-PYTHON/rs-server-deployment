@@ -94,8 +94,8 @@ resources:
   limit:
     # -- Pod memory limit
     ram: "1000Mi"
-    # -- Pod CPU limit
-    cpu: "500m"
+    # -- Pod CPU limit; 1 CPU reduced throttling in the RSPY-1311 load test (2000 requests in parallel, all good)
+    cpu: "1"
 
 # -- Pod affinity
 affinity:
