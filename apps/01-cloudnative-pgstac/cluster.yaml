@@ -46,17 +46,17 @@ spec:
   postgresql:
     parameters:
       # shared_buffers: should be 1/4 of the total RAM
-      shared_buffers: "256MB"
+      shared_buffers: "512MB"
       # effective_cache_size: should be 3/4 of the total RAM
-      effective_cache_size: "768MB"
+      effective_cache_size: "1536MB"
 
   resources:
     requests:
-      memory: "256Mi"
-      cpu: 100m
+      memory: "512Mi"
+      cpu: 250m
     limits:
-      memory: "1024Mi"
-      cpu: 300m
+      memory: "2048Mi"
+      cpu: "2"
 
   storage:
     storageClass: csi-cinder-high-speed-gen2-retain
