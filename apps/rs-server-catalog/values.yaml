@@ -90,12 +90,12 @@ resources:
     # -- Pod memory request
     ram: "256Mi"
     # -- Pod CPU request
-    cpu: "100m"
+    cpu: "250m"
   limit:
     # -- Pod memory limit
     ram: "1000Mi"
     # -- Pod CPU limit
-    cpu: "500m"
+    cpu: "1"
 
 # -- Pod affinity
 affinity:
